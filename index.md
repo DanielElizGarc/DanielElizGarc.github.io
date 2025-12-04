@@ -3,6 +3,10 @@
 
 I am a electrical engineer major at CSUF and I plan on graduating in 2028.
 
+# Computer Science Projects
+
+My github page is https://github.com/DanielElizGarc
+
 ## Favorite CPSC 120 Labs
 
 * Lab 7, Part 1
